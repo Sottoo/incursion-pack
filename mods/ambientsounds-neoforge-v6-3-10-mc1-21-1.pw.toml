@@ -1,0 +1,8 @@
+name = "AmbientSounds_NEOFORGE_v6.3.10_mc1.21.1"
+filename = "AmbientSounds_NEOFORGE_v6.3.10_mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Sottoo/incursion-pack/1.21.1/jars/AmbientSounds_NEOFORGE_v6.3.10_mc1.21.1.jar"
+hash-format = "sha256"
+hash = "e9a402d8d6787c53b6e607f875718aed2037efb2b6b9ce9e47ad22695e3d9f23"

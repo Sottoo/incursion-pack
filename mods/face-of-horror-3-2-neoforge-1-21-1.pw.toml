@@ -1,0 +1,8 @@
+name = "face_of_horror-3.2-neoforge-1.21.1"
+filename = "face_of_horror-3.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Sottoo/incursion-pack/1.21.1/jars/face_of_horror-3.2-neoforge-1.21.1.jar"
+hash-format = "sha256"
+hash = "0c1a81130162c9dd35763cb9ec82f02a7d22c40dc540fb31c72aa24fc4d9370c"

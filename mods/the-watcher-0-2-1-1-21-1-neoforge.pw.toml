@@ -1,0 +1,8 @@
+name = "the-watcher-0.2.1-1.21.1-neoforge"
+filename = "the-watcher-0.2.1-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Sottoo/incursion-pack/1.21.1/jars/the-watcher-0.2.1-1.21.1-neoforge.jar"
+hash-format = "sha256"
+hash = "3f98cd79040250346a30a1c7964a39e80a6ce86991954edec07eef07077e13d3"
