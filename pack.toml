@@ -1,12 +1,12 @@
 name = "Incursion 1.21.1"
 author = "Sottoo"
-version = "0.19.0"
+version = "0.20.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "32d975299fa29523dbe089c465c4797ff03188f52004c2c12f36e47b2bb8c2c8"
+hash = "b95e2260c458a1694e8065b3f46ce69d7d2ea974242fa257f435f2098cd33299"
 
 [versions]
 minecraft = "1.21.1"

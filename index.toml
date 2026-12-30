@@ -125,8 +125,8 @@ hash = "bed763caeb953d7c022f6811bade854d78d0ff2d18a29f97cb8bc7b07d76a4e5"
 metafile = true
 
 [[files]]
-file = "mods/incursion-0-19-0.pw.toml"
-hash = "44468f39f959536dbeffc4b0f61400dab83d4aa9a300aab44362bb370aabd78f"
+file = "mods/incursion-0-20-0.pw.toml"
+hash = "0a703b472ec3a3bc573d05a662b37ea29e602474352843fa90495638d4895366"
 metafile = true
 
 [[files]]

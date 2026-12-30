@@ -1,0 +1,8 @@
+name = "incursion-0.20.0"
+filename = "incursion-0.20.0.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Sottoo/incursion-pack/1.21.1/jars/incursion-0.20.0.jar"
+hash-format = "sha256"
+hash = "1569cf7a88a7c3385d12188b3507c8eed7271c5359e43949b0e10b918be894cc"
